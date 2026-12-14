@@ -1,2 +1,3 @@
-# klencod-java-harbi_tv_android_project-v4
-Project created by KLENCOD IDE
+# Harbi TV Android Project (v4)
+
+تم إصلاح مشكلة عدم تعريف مستودعات التبعيات (`google()` و `mavenCentral()`) في `settings.gradle` و `build.gradle` و `app/build.gradle` لتفادي فشل مهمة `:app:checkDebugAarMetadata`.
